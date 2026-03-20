@@ -13,7 +13,7 @@ public class CategoriaService {
     @Autowired
     private CategoriaRepository categoriaRepository;
 
-    public List<CategoriaModel> findAll(){
+    public List<CategoriaModel> buscarCategorias(){
         return categoriaRepository.findAll();
     }
     public CategoriaModel criarCategoria(CategoriaModel categoriaModel) {
